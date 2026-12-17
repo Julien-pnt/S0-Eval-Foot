@@ -11,7 +11,7 @@ public class Equipe
     private readonly List<Joueur> _joueurs;
 
     // Constructeur par défaut : c'est lui qui crée la liste (sans lui, _joueurs vaudrait null).
-    // Kahoot Q3 — new Equipe().Nom vaut "Sans nom".
+    // Kahoot Q3 — new Equipe().Nom vaut "Sans nom"
     public Equipe()
     {
         _nom = "Sans nom";
