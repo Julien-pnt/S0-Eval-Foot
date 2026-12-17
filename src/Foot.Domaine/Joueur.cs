@@ -15,7 +15,7 @@ public class Joueur
     private readonly Equipe _equipe;
 
     // Le lien se crée dans les DEUX sens, ici et seulement ici.
-    // Kahoot Q6 — après new Joueur(…, nantes) : le joueur connaît nantes ET nantes connaît le joueur.
+    // Kahoot Q6 — après new Joueur(…, nantes) : le joueur connaît nantes ET nantes connaît le joueur. Donc ils sont liés dans les deux sens.
     public Joueur(string nom, int numero, Equipe equipe)
     {
         // Valider AVANT de créer le lien : sinon l'équipe garderait un joueur refusé.
