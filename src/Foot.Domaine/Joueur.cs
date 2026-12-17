@@ -36,6 +36,7 @@ public class Joueur
         _equipe = equipe;              // Joueur → Equipe
         equipe.AjouterJoueur(this);    // Equipe → Joueur (avec la règle du numéro unique)
                                        // Kahoot Q14 — this = le joueur en cours de création
+                                       // Q14 - Le joueur est en cours de création avec this 
     }
 
     public string Nom { get { return _nom; } }
