@@ -56,7 +56,7 @@ public class Equipe
     }
 
     // Kahoot Q15 — override : Equipe redéfinit ToString ; Console.WriteLine(nantes) l'utilise.
-    public override string ToString()
+    public override string ToString() // Q15 — override : Equipe redéfinit ToString ; Console.WriteLine(nantes) l'utilise.
     {
         return $"{_nom} « {_devise} » ({_joueurs.Count} joueurs)";
     }
