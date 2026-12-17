@@ -14,7 +14,7 @@ public class BinavigabiliteTests
 
         var lafont = new Joueur("Lafont", 1, nantes);
 
-        Assert.Same(nantes, lafont.Equipe);
+        Assert.Same(nantes, lafont.Equipe); // Q18 — Assert.Same : les deux désignent le MÊME objet (Assert.Equal compare des valeurs).
     }
 
     // Kahoot Q6 — sens Equipe → Joueur : le lien retour existe aussi.
