@@ -4,7 +4,7 @@ namespace Foot.Tests;
 
 // Kahoot Q1, Q2, Q11, Q15 : classe, objet, propriété en lecture seule, champ privé, ToString.
 // Kahoot Q20 — chaque test : Arrange (préparer) / Act (UNE action) / Assert (vérifier).
-public class ObjetTests
+public class ObjetTests // Q20 — chaque test : Arrange (préparer) / Act (UNE action) / Assert (vérifier).
 {
     // Kahoot Q1 — Equipe est une classe ; chaque new crée un objet (une instance) différent.
     [Fact]
