@@ -28,7 +28,7 @@ public class Equipe
     }
 
     // Propriétés en lecture seule (un get, pas de set) : on observe l'objet sans pouvoir le casser.
-    // Kahoot Q2 — nantes.Nom = "PSG"; ne compile pas (CS0200) : Nom est en lecture seule.
+    // Kahoot Q2 
     public string Nom { get { return _nom; } }
     public string Devise { get { return _devise; } }
 
