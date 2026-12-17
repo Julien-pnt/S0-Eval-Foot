@@ -34,6 +34,7 @@ public class Equipe
 
     // On donne la liste sous la forme IReadOnlyList : on peut la lire et la parcourir, pas y ajouter.
     // Kahoot Q8 — nantes.Joueurs.Add(…) ne compile pas (CS1061) : IReadOnlyList n'a pas de Add.
+    // C'est une liste on ne peut pas ajouter de joueur directement à l'équipe, il faut passer par le constructeur de Joueur.
     public IReadOnlyList<Joueur> Joueurs { get { return _joueurs; } }
 
     // Règle métier : deux joueurs d'une même équipe n'ont pas le même numéro.
