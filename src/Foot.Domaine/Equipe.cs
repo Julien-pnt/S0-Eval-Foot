@@ -23,7 +23,7 @@ public class Equipe
     // Kahoot Q4 — : this() appelle d'abord le constructeur par défaut.
     public Equipe(string nom, string devise) : this()
     {
-        _nom = nom;
+        _nom = nom; // Il appel le constructeur par défaut avant d'exécuter le corps de ce constructeur.
         _devise = devise;
     }
 
