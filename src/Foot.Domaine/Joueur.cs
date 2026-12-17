@@ -26,10 +26,6 @@ public class Joueur
             throw new ArgumentOutOfRangeException(nameof(numero), numero, // Q16 — numéro hors de 1 à 99 : ArgumentOutOfRangeException.
                 $"Le numéro d'un joueur est compris entre {NumeroMin} et {NumeroMax}.");
         }
-        {
-            throw new ArgumentOutOfRangeException(nameof(numero), numero,
-                $"Le numéro d'un joueur est compris entre {NumeroMin} et {NumeroMax}.");
-        }
 
         _nom = nom;
         _numero = numero;
