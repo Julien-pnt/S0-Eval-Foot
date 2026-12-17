@@ -5,7 +5,7 @@ public class Joueur
     // const : une valeur connue à la compilation, partagée par tous les joueurs.
     // Kahoot Q13 — const : une valeur fixée à la compilation.
     private const int NumeroMin = 1;
-    private const int NumeroMax = 99;
+    private const int NumeroMax = 99; // Q13 - Valeur maximum du numéro d'un joueur
 
     // readonly : la valeur est donnée une seule fois, dans le constructeur (un joueur ne change pas d'équipe).
     // Kahoot Q12 — _equipe est readonly : sa valeur est donnée seulement dans le constructeur.
