@@ -14,7 +14,7 @@ public class Equipe
     // Kahoot Q3 — new Equipe().Nom vaut "Sans nom"
     public Equipe()
     {
-        _nom = "Sans nom";
+        _nom = "Sans nom"; // Q3
         _devise = "";
         _joueurs = [];
     }
