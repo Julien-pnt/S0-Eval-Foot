@@ -21,7 +21,11 @@ public class Joueur
         // Valider AVANT de créer le lien : sinon l'équipe garderait un joueur refusé.
         // Kahoot Q10 — le if est en tête pour ne jamais lier un joueur refusé.
         // Kahoot Q16 — numéro hors de 1 à 99 : ArgumentOutOfRangeException.
-        if (numero < NumeroMin || numero > NumeroMax)
+        if (numero < NumeroMin || numero > NumeroMax) // Q10, pour check si on a pas un numéro hors de 1 à 99
+        {
+            throw new ArgumentOutOfRangeException(nameof(numero), numero,
+                $"Le numéro d'un joueur est compris entre {NumeroMin} et {NumeroMax}.");
+        }
         {
             throw new ArgumentOutOfRangeException(nameof(numero), numero,
                 $"Le numéro d'un joueur est compris entre {NumeroMin} et {NumeroMax}.");
