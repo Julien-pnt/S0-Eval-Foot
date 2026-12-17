@@ -12,7 +12,7 @@ public class Joueur
     // Kahoot Q19 — un seul champ Equipe (et pas une liste) : un joueur appartient à exactement une équipe.
     private readonly string _nom;
     private readonly int _numero;
-    private readonly Equipe _equipe;
+    private readonly Equipe _equipe; // Q12 en readonly : sa valeur est donnée seulement dans le constructeur (un joueur ne change pas d'équipe).
 
     // Le lien se crée dans les DEUX sens, ici et seulement ici.
     // Kahoot Q6 — après new Joueur(…, nantes) : le joueur connaît nantes ET nantes connaît le joueur. Donc ils sont liés dans les deux sens.

@@ -8,7 +8,7 @@ public class Equipe
     // Kahoot Q11 — private : seul le code de la classe Equipe peut utiliser _joueurs.
     private readonly string _nom;
     private readonly string _devise;
-    private readonly List<Joueur> _joueurs;
+    private readonly List<Joueur> _joueurs; // Q11 — private : seul le code de la classe Equipe peut utiliser _joueurs.
 
     // Constructeur par défaut : c'est lui qui crée la liste (sans lui, _joueurs vaudrait null).
     // Kahoot Q3 — new Equipe().Nom vaut "Sans nom"
