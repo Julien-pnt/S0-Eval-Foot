@@ -17,9 +17,9 @@ public class RegleTests
 
     // Kahoot Q16 — un numéro hors de 1 à 99 : ArgumentOutOfRangeException.
     // Kahoot Q17 — une [Theory] avec deux [InlineData] : xUnit lance DEUX tests.
-    [Theory]
-    [InlineData(0)]
-    [InlineData(100)]
+    [Theory] // Q17 - Theory
+    [InlineData(0)] // Q17 - Paramètre de test : 0 est hors de 1 à 99
+    [InlineData(100)] // Q17 - Paramètre de test : 100 est hors de 1 à 99
     public void Un_numero_hors_de_1_a_99_est_refuse(int numero)
     {
         var nantes = new Equipe("FC Nantes", "Le jeu à la nantaise");
