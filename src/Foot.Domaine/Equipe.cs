@@ -48,7 +48,7 @@ public class Equipe
             if (deja.Numero == joueur.Numero)
             {
                 // Kahoot Q9 — numéro déjà pris : InvalidOperationException.
-                throw new InvalidOperationException($"Le numéro {joueur.Numero} est déjà pris dans {_nom}.");
+                throw new InvalidOperationException($"Le numéro {joueur.Numero} est déjà pris dans {_nom}."); // Il met une erreur pour dire que c'est déjà pris, il ne peut pas ajouter le joueur à l'équipe
             }
         }
 
